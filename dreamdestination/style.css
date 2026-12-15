@@ -1,0 +1,314 @@
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* Header */
+header {
+    background-color: #1763bd;
+    color: white;
+    min-height: 75px;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcf56;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    font-size: 11px;
+    text-align: right;
+}
+
+.contact strong {
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* Hero Section */
+.hero {
+    height: 480px;
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 40, 80, 0.20);
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    width: 90%;
+}
+
+.hero-content p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    margin: 8px 0 30px;
+}
+
+/* Search Bar */
+.search-box {
+    background: white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    max-width: 750px;
+    margin: auto;
+    border-radius: 5px;
+    gap: 5px;
+}
+
+.search-box input,
+.search-box select {
+    padding: 13px;
+    border: none;
+    outline: none;
+    width: 25%;
+    color: #555;
+    background: white;
+}
+
+.search-box button {
+    background: #f6b943;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #e69b17;
+}
+
+/* Best Offers */
+.offers {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.offers h2,
+.why-us h2 {
+    font-size: 25px;
+    color: #26364a;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #777;
+    margin-top: 7px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.destination-card {
+    background: white;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    font-size: 13px;
+    color: #333;
+}
+
+.card-info strong {
+    color: #1763bd;
+}
+
+/* Why Choose Us */
+.why-us {
+    background-image: linear-gradient(
+        rgba(0, 50, 90, 0.65),
+        rgba(0, 50, 90, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.why-us h2 {
+    color: white;
+}
+
+.why-us .subtitle {
+    color: #eeeeee;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 45px;
+}
+
+.feature {
+    padding: 15px;
+}
+
+.feature-icon {
+    width: 65px;
+    height: 65px;
+    background: white;
+    color: #e9a82d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    margin: 0 auto 20px;
+}
+
+.feature h3 {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.feature p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #eeeeee;
+}
+
+/* Footer */
+footer {
+    background: #123d6a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .contact {
+        text-align: center;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box select,
+    .search-box button {
+        width: 100%;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
